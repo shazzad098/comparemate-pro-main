@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Welcome to your Lovable project
 
 ## Project info
@@ -71,3 +72,7 @@ Yes, you can!
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+=======
+# comparemate-pro-main
+You can compare smartphone, gpu, cpu and ram through this website.
+>>>>>>> 04ab3f90296586a8e83e59cc82511c53a276d451
